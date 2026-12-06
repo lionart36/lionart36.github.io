@@ -1,9 +1,70 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Green13 Games</title><link rel="stylesheet" href="_style.css"></head>
-<body><main>
-<header><img src="icon.png" alt=""><b>Green13 Games</b></header>
-<h1>Arrow Hues</h1>
-<p>A calm color logic puzzle. Slide the arrows out, feed the color gate, and paint the picture, one level at a time. Coming soon to Google Play.</p>
-<p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a></p>
-<footer>Contact: <a href="mailto:lionart36@gmail.com">lionart36@gmail.com</a></footer>
-</main></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arrow Hues · Green13 Games</title>
+<meta name="description" content="Arrow Hues is a calm color logic puzzle. Slide the arrows out, feed the color gate, and paint the picture.">
+<meta name="theme-color" content="#1f1530">
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="_style.css"></head>
+<body>
+<div class="band"><div class="wrap">
+  <div class="bar"><a class="brand" href="index.html"><img src="logo.png" alt="">Green13 Games</a>
+    <nav aria-label="Pages"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div>
+  <div class="hero">
+    <div>
+      <img class="appicon" src="icon.png" alt="Arrow Hues app icon">
+      <h1>Arrow Hues</h1>
+      <p>A calm color logic puzzle. Slide the arrows out, feed the color gate, and paint the picture, one level at a time.</p>
+      <span class="pill"><i></i>Coming soon to Google Play</span>
+    </div>
+    <div class="board" id="board" role="group" aria-label="Arrow tiles. Tap one to slide it away.">
+      <button class="tile tR up" aria-label="Red arrow, up"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 20.4 12.4h-5.6v8.4H9.2v-8.4H3.6z"/></svg></button>
+      <button class="tile tO right" aria-label="Orange arrow, right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 20.4 12.4h-5.6v8.4H9.2v-8.4H3.6z"/></svg></button>
+      <button class="tile tY down" aria-label="Yellow arrow, down"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 20.4 12.4h-5.6v8.4H9.2v-8.4H3.6z"/></svg></button>
+      <button class="tile tG left" aria-label="Green arrow, left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 20.4 12.4h-5.6v8.4H9.2v-8.4H3.6z"/></svg></button>
+      <button class="tile tB up" aria-label="Blue arrow, up"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 20.4 12.4h-5.6v8.4H9.2v-8.4H3.6z"/></svg></button>
+      <button class="tile tP right" aria-label="Purple arrow, right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 20.4 12.4h-5.6v8.4H9.2v-8.4H3.6z"/></svg></button>
+      <button class="tile tY left" aria-label="Yellow arrow, left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 20.4 12.4h-5.6v8.4H9.2v-8.4H3.6z"/></svg></button>
+      <button class="tile tR down" aria-label="Red arrow, down"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 20.4 12.4h-5.6v8.4H9.2v-8.4H3.6z"/></svg></button>
+      <button class="tile tG up" aria-label="Green arrow, up"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 20.4 12.4h-5.6v8.4H9.2v-8.4H3.6z"/></svg></button>
+      <p class="boardnote">Go on, tap one.</p>
+    </div>
+  </div>
+</div></div>
+
+<main class="wrap">
+  <section class="section" aria-labelledby="how">
+    <h2 id="how">How it plays</h2>
+    <ol class="steps">
+      <li><span class="tile tR up"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 20.4 12.4h-5.6v8.4H9.2v-8.4H3.6z"/></svg></span><h3>Tap an arrow</h3><p>It slides off the board the way it points, as long as its path is clear. Crash into another arrow and you lose a heart.</p></li>
+      <li><span class="tile tG right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 20.4 12.4h-5.6v8.4H9.2v-8.4H3.6z"/></svg></span><h3>Feed the gate</h3><p>The color gate takes three arrows of its color at a time. Other colors wait in a five-slot tray.</p></li>
+      <li><span class="tile tB down"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 20.4 12.4h-5.6v8.4H9.2v-8.4H3.6z"/></svg></span><h3>Paint the picture</h3><p>Every full gate paints part of a pixel picture. Collect all 40 in your gallery.</p></li>
+    </ol>
+  </section>
+  <section class="section" aria-labelledby="info">
+    <h2 id="info">Good to know</h2>
+    <p style="max-width:60ch;margin:0 0 20px">Arrow Hues has no accounts and no servers. Your progress stays on your phone. Read the details below.</p>
+    <div class="links"><a class="btn" href="privacy.html">Privacy policy</a><a class="btn" href="terms.html">Terms of service</a></div>
+  </section>
+</main>
+
+<footer class="site"><div class="wrap">
+  <div class="who"><img src="logo.png" alt=""><span>Green13 Games</span></div>
+  <div class="fl"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a><a href="mailto:lionart36@gmail.com">lionart36@gmail.com</a></div>
+</div></footer>
+
+<script>
+// Tap a tile and it slides off the board, then comes back, like in the game.
+(function(){
+  var calm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('#board .tile').forEach(function(t){
+    t.addEventListener('click',function(){
+      if(t.classList.contains('go'))return;
+      t.classList.add('go');
+      setTimeout(function(){
+        t.classList.add('back');t.classList.remove('go');
+        void t.offsetWidth;t.classList.remove('back');
+      },calm?250:1400);
+    });
+  });
+})();
+</script>
+</body></html>
